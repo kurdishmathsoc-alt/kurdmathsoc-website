@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>KMS Seminar Series | Kurdish Mathematical Society</title>
 <style>
   :root{--navy:#102c46;--blue:#194d68;--gold:#d7b56d;--ink:#1d2d3b;--muted:#657789;--line:#e3eaf0;--paper:#f5f8fa;--white:#fff;}
@@ -61,47 +62,45 @@
 </style>
 </head>
 <body>
-
 <style>
 .kms-site-nav{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#0b1f3a;color:#fff;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:0 0 22px;border-radius:0 0 14px 14px}
 .kms-site-brand{display:flex;align-items:center;flex-shrink:0}.kms-site-brand img{display:block;height:62px;width:auto;max-width:155px;object-fit:contain;background:#fff;padding:2px;border-radius:2px}.kms-site-nav-links{display:flex;gap:18px;flex-wrap:wrap;align-items:center}.kms-site-nav a{color:#fff;text-decoration:none;font-size:14px}.kms-site-nav a:hover{color:#e7c979}
 </style>
-<nav class="kms-site-nav"><a class="kms-site-brand" href="../" aria-label="Kurdish Mathematical Society home"><img src="/assets/kms-logo.webp" alt="Kurdish Mathematical Society — official KMS logo"></a><div class="kms-site-nav-links"><a href="../">Home</a><a href="../about/">About</a><a href="./">Seminar Series</a><a href="../education/">Education</a><a href="../activities/">Activities</a><a href="../contact/">Contact</a></div></nav>
-
+<nav class="kms-site-nav"><a aria-label="Kurdish Mathematical Society home" class="kms-site-brand" href="../"><img alt="Kurdish Mathematical Society — official KMS logo" src="/assets/kms-logo.webp"/></a><div class="kms-site-nav-links"><a href="../">Home</a><a href="../about/">About</a><a href="./">Seminar Series</a><a href="../education/">Education</a><a href="../activities/">Activities</a><a href="../contact/">Contact</a></div></nav>
 <div id="kms-archive">
-  <header class="kms-hero">
-    <div class="kms-eyebrow">Kurdish Mathematical Society</div>
-    <h1>KMS Seminar Series</h1>
-    <p>Connecting mathematicians, researchers and students through international seminars, scientific discussions and collaborative research.</p>
-  </header>
-  <section class="kms-stats" aria-label="Seminar archive overview">
-    <div class="kms-stat"><strong>24</strong><span>Seminars archived</span></div>
-    <div class="kms-stat"><strong>3</strong><span>Seminar series</span></div>
-    <div class="kms-stat"><strong>2022–2026</strong><span>Archive period</span></div>
-  </section>
-  <h2 class="kms-section-title">Explore the seminar archive</h2>
-  <p class="kms-subtitle">Search by seminar title, speaker, institution or abstract. Filter the archive by seminar series or year, and expand each abstract to read more.</p>
-  <div class="kms-controls">
-    <input id="kms-search" type="search" placeholder="Search seminars, speakers, topics…" aria-label="Search seminars">
-    <select id="kms-series" aria-label="Filter by seminar series">
-      <option value="all">All seminar series</option><option value="3">Series 3 · 2025–2026</option><option value="2">Series 2 · 2024–2025</option><option value="1">Series 1 · 2022</option>
-    </select>
-    <select id="kms-year" aria-label="Filter by year">
-      <option value="all">All years</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2022">2022</option>
-    </select>
-    <button class="kms-clear" id="kms-clear" type="button">Reset filters</button>
-  </div>
-  <div class="kms-results"><span id="kms-count" aria-live="polite">Showing 24 seminars</span><span>Newest first</span></div>
-  <div class="kms-grid" id="kms-grid"></div>
-  <footer class="kms-footer">
-    <strong>KURDISH MATHEMATICAL SOCIETY</strong><br>
-    Research · Education · International Collaboration<br>
-    <a href="mailto:kurdish.math.soc@gmail.com">Contact us</a>
-    <a href="https://web.facebook.com/profile.php?id=100077864006896" target="_blank" rel="noopener">Facebook</a>
-    <a href="https://www.linkedin.com/in/kurdish-mathematical-society-73930623" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://chat.whatsapp.com/IN4iH8pTRUp9vhOKvAGcgF?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">WhatsApp</a>
-    <br><a href="https://www.kurdmathsoc.org/kms-seminar-series" target="_blank" rel="noopener">Open original seminar archive</a>
-  </footer>
+<header class="kms-hero">
+<div class="kms-eyebrow">Kurdish Mathematical Society</div>
+<h1>KMS Seminar Series</h1>
+<p>Connecting mathematicians, researchers and students through international seminars, scientific discussions and collaborative research.</p>
+</header>
+<section aria-label="Seminar archive overview" class="kms-stats">
+<div class="kms-stat"><strong>24</strong><span>Seminars archived</span></div>
+<div class="kms-stat"><strong>3</strong><span>Seminar series</span></div>
+<div class="kms-stat"><strong>2022–2026</strong><span>Archive period</span></div>
+</section>
+<h2 class="kms-section-title">Explore the seminar archive</h2>
+<p class="kms-subtitle">Search by seminar title, speaker, institution or abstract. Filter the archive by seminar series or year, and expand each abstract to read more.</p>
+<div class="kms-controls">
+<input aria-label="Search seminars" id="kms-search" placeholder="Search seminars, speakers, topics…" type="search"/>
+<select aria-label="Filter by seminar series" id="kms-series">
+<option value="all">All seminar series</option><option value="3">Series 3 · 2025–2026</option><option value="2">Series 2 · 2024–2025</option><option value="1">Series 1 · 2022</option>
+</select>
+<select aria-label="Filter by year" id="kms-year">
+<option value="all">All years</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2022">2022</option>
+</select>
+<button class="kms-clear" id="kms-clear" type="button">Reset filters</button>
+</div>
+<div class="kms-results"><span aria-live="polite" id="kms-count">Showing 24 seminars</span><span>Newest first</span></div>
+<div class="kms-grid" id="kms-grid"></div>
+<footer class="kms-footer">
+<strong>KURDISH MATHEMATICAL SOCIETY</strong><br/>
+    Research · Education · International Collaboration<br/>
+<a href="mailto:kurdish.math.soc@gmail.com">Contact us</a>
+<a href="https://web.facebook.com/profile.php?id=100077864006896" rel="noopener" target="_blank">Facebook</a>
+<a href="https://www.linkedin.com/in/kurdish-mathematical-society-73930623" rel="noopener" target="_blank">LinkedIn</a>
+<a href="https://chat.whatsapp.com/IN4iH8pTRUp9vhOKvAGcgF?s=cl&amp;p=a&amp;iam=2" rel="noopener" target="_blank">WhatsApp</a>
+<br/><a href="https://www.kurdmathsoc.org/kms-seminar-series" rel="noopener" target="_blank">Open original seminar archive</a>
+</footer>
 </div>
 <script>
 // All 24 speaker photographs are embedded as data URLs in the seminar records below.
