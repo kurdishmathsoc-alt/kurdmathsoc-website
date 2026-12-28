@@ -1,4 +1,3 @@
-KMS HOMEPAGE DRAFT 5
-Four colored mathematical points connect via animated curves to one central node. Further curves extend into a wider abstract global network. No flag, map, geographic boundaries, or explicit labels for the four points. The KMS four-knot logo remains stationary in the top-left header.
-Replace public/index.html and copy assets/kms-logo.webp.
-Photographic slideshow still uses temporary text panels.
+KMS HOMEPAGE DRAFT 6
+Removed the floating integral, infinity and Euler formula labels. Kept four connected mathematical points, central hub, outward network curves, animations, original KMS logo in the header, and Kurdish description.
+Copy index.html and assets/kms-logo.webp into public/ preserving the assets folder.
