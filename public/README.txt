@@ -1,1 +1,7 @@
-KMS website redesign DRAFT. Copy contents of this archive into the repository public/ folder, preserving subfolders. Existing seminar page includes 24 records and embedded speaker photographs. The homepage slideshow uses verified activity text with color panels; it does not claim to display documentary photographs. Google Sites remains the source for some full archives, blog articles, original posters and photographs. Check all content and links before replacing the live domain. No deployment has been performed.
+KMS HOME PAGE MOTION DRAFT
+Replace public/index.html with index.html after review.
+This draft is standalone (CSS and JS embedded).
+The center KMS emblem is a placeholder because the exact original four-knot logo asset was not available in this session. Keep the emblem stationary when inserting the original image.
+The mathematics orbit rings, symbols, and line drawing animate using CSS. Reduced-motion accessibility preference is respected.
+The Kurdish mission text is copied from the original homepage content.
+Navigation uses intended routes for the other pages. The slideshow uses text panels until original photographs are available.
