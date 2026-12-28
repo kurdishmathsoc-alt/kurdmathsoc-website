@@ -1,3 +1,3 @@
-KMS HOMEPAGE DRAFT 6
-Removed the floating integral, infinity and Euler formula labels. Kept four connected mathematical points, central hub, outward network curves, animations, original KMS logo in the header, and Kurdish description.
-Copy index.html and assets/kms-logo.webp into public/ preserving the assets folder.
+KMS ABOUT PAGE DRAFT 1
+Copy about/index.html to public/about/index.html. The logo asset is the same as on the homepage, and is included for convenience.
+Board names and affiliations are copied exactly from the user-provided Kurdish list. The historical dates 2021 and 2025 are from the original KMS website. Collaboration invitation is based on the society's requested wording.
